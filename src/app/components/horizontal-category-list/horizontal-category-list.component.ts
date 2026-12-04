@@ -36,8 +36,8 @@ export class HorizontalCategoryListComponent {
 			}
 		}
 
-		// Select 4 random categories
-		while (this.cards.length < 4) {
+		// Select up to 4 random categories with distinct icons
+		while (this.cards.length < 4 && categoryCards.length > 0) {
 			let i = Math.floor(Math.random() * categoryCards.length)
 			let selectedCard = categoryCards.splice(i, 1)[0]
 

@@ -24,7 +24,7 @@ import { FontAwesomeModule } from "@fortawesome/angular-fontawesome"
 import { ServiceWorkerModule } from "@angular/service-worker"
 
 // Apollo
-import { provideHttpClient, withInterceptorsFromDi, withXhr } from "@angular/common/http"
+import { provideHttpClient, withInterceptorsFromDi } from "@angular/common/http"
 import { APOLLO_NAMED_OPTIONS, Apollo } from "apollo-angular"
 import { HttpLink } from "apollo-angular/http"
 import { InMemoryCache } from "@apollo/client/core"
@@ -250,7 +250,7 @@ import { OrderConfirmationPageComponent } from "./pages/order-confirmation-page/
 			},
 			deps: [HttpLink]
 		},
-		provideHttpClient(withXhr(), withInterceptorsFromDi()),
+		provideHttpClient(withInterceptorsFromDi()),
 		provideClientHydration(withEventReplay(), withNoIncrementalHydration()),
 		provideLitHydration()
 	]
