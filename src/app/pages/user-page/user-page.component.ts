@@ -178,21 +178,6 @@ export class UserPageComponent {
 		}
 	}
 
-	showSignupPage() {
-		if (
-			this.redirect != null &&
-			(this.redirect == "author/setup" ||
-				this.redirect.startsWith("store/book/"))
-		) {
-			Dav.ShowSignupPage(
-				environment.apiKey,
-				`${window.location.origin}/${this.redirect}`
-			)
-		} else {
-			Dav.ShowSignupPage(environment.apiKey, window.location.origin)
-		}
-	}
-
 	logout() {
 		this.logoutDialog.hide()
 		this.dataService.dav.Logout().then(() => (window.location.href = "/user"))
