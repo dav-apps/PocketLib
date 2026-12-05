@@ -114,7 +114,8 @@
 				"serve": {
 					"builder": "@angular/build:dev-server",
 					"options": {
-						"buildTarget": "PocketLib:build"
+						"buildTarget": "PocketLib:build",
+						"prebundle": false
 					},
 					"configurations": {
 						"production": {
