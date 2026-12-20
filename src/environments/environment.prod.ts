@@ -3,7 +3,7 @@ import { Environment } from "dav-js"
 export const environment = {
 	environment: Environment.Production,
 	apiKey: "gHgHKRbIjdguCM4cv5481hdiF5hZGWZ4x12Ur-7v",
-	davApiUrl: "https://dav-api-ax6gp.ondigitalocean.app",
+	davApiUrl: "https://api.dav-apps.tech",
 	pocketlibApiUrl: "https://pocketlib-api-bdb2i.ondigitalocean.app",
 	websiteBaseUrl: "https://dav-apps.tech",
 	appId: 6,
