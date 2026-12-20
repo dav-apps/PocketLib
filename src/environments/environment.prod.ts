@@ -4,7 +4,7 @@ export const environment = {
 	environment: Environment.Production,
 	apiKey: "gHgHKRbIjdguCM4cv5481hdiF5hZGWZ4x12Ur-7v",
 	davApiUrl: "https://api.dav-apps.tech",
-	pocketlibApiUrl: "https://pocketlib-api-bdb2i.ondigitalocean.app",
+	pocketlibApiUrl: "https://api.pocketlib.app",
 	websiteBaseUrl: "https://dav-apps.tech",
 	appId: 6,
 	bookTableId: 14,
