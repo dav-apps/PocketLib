@@ -32,9 +32,8 @@ Run `npm test` for the regression tests and `npm run build` for the production
 browser and SSR bundles. `npm start` serves the production build on port 3001
 (override with `PORT`).
 
-SSR accepts `pocketlib.app`, `www.pocketlib.app`, and local loopback hosts by
-default. The staging build (`npm run build:staging`) also accepts
-[`staging.pocketlib.app`](https://staging.pocketlib.app/).
+SSR accepts `pocketlib.app`, `www.pocketlib.app`, `staging.pocketlib.app`, and
+local loopback hosts by default in all builds.
 To override the default list, set `NG_ALLOWED_HOSTS` to a comma-separated
 list of allowed hostnames (without schemes or ports).
 

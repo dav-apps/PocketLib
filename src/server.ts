@@ -2,8 +2,6 @@ import "@dav-apps/ssr-angular/enable-lit-ssr.js"
 import { APP_BASE_HREF } from "@angular/common"
 import { REQUEST_LANGUAGE, RESPONSE_STATE } from "./app/misc/tokens"
 import { CommonEngine, isMainModule } from "@angular/ssr/node"
-import { Environment } from "dav-js"
-import { environment } from "./environments/environment"
 import express from "express"
 import { dirname, join, resolve } from "node:path"
 import { fileURLToPath } from "node:url"
@@ -14,10 +12,7 @@ const browserDistFolder = resolve(serverDistFolder, "../browser")
 const indexHtml = join(serverDistFolder, "index.server.html")
 
 const app = express()
-const allowedHosts = ["pocketlib.app", "www.pocketlib.app", "localhost", "127.0.0.1", "[::1]"]
-if (environment.environment === Environment.Staging) {
-	allowedHosts.push("staging.pocketlib.app")
-}
+const allowedHosts = ["pocketlib.app", "www.pocketlib.app", "staging.pocketlib.app", "localhost", "127.0.0.1", "[::1]"]
 const commonEngine = new CommonEngine({ allowedHosts })
 
 /**
