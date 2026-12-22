@@ -79,9 +79,9 @@
 
 			<p class="plan-label">
 				{{
-					dataService.dav.user.Plan == 0
+					dataService.dav.user.Plan == Plan.Free
 						? locale.planFree
-						: dataService.dav.user.Plan == 1
+						: dataService.dav.user.Plan == Plan.Plus
 						? locale.planPlus
 						: locale.planPro
 				}}
@@ -106,7 +106,7 @@
 		</div>
 	</div>
 
-	@if (dataService.dav.user.Plan < 2 && storeLanguages.includes("de")) {
+	@if (dataService.dav.user.Plan != Plan.Pro && storeLanguages.includes("de")) {
 	<div class="pro-card-container">
 		<dav-card>
 			<div class="pro-card-inner-container">

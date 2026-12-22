@@ -7,7 +7,7 @@ import {
 	faLock,
 	faLockKeyhole
 } from "@fortawesome/pro-light-svg-icons"
-import { Dav } from "dav-js"
+import { Dav, Plan } from "dav-js"
 import { LogoutDialogComponent } from "src/app/components/dialogs/logout-dialog/logout-dialog.component"
 import { UpgradeProDialogComponent } from "src/app/components/dialogs/upgrade-pro-dialog/upgrade-pro-dialog.component"
 import { DataService } from "src/app/services/data-service"
@@ -32,6 +32,7 @@ export class UserPageComponent {
 	faLockKeyhole = faLockKeyhole
 	faCircleInfo = faCircleInfo
 	locale = this.localizationService.locale.userPage
+	Plan = Plan
 	@ViewChild("logoutDialog")
 	logoutDialog: LogoutDialogComponent
 	@ViewChild("upgradeProDialog")
