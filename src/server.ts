@@ -28,6 +28,15 @@ const commonEngine = new CommonEngine({ allowedHosts })
  */
 
 /**
+ * Health check for load balancers and uptime monitoring.
+ * Has to stay above the catch-all handlers, so that it doesn't render the app.
+ */
+app.get("/health", (req, res) => {
+	res.set("Cache-Control", "no-store")
+	res.status(200).json({ status: "ok" })
+})
+
+/**
  * Serve static files from /browser
  */
 app.get(
