@@ -16,6 +16,7 @@ const allowedHosts = [
 	"pocketlib.app",
 	"www.pocketlib.app",
 	"staging.pocketlib.app",
+	"pocketlib.dav-apps.tech",
 	"pocketlib-staging.164.37.119.126.sslip.io",
 	"pocketlib.164.37.119.126.sslip.io",
 	"localhost",
