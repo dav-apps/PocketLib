@@ -12,7 +12,15 @@ const browserDistFolder = resolve(serverDistFolder, "../browser")
 const indexHtml = join(serverDistFolder, "index.server.html")
 
 const app = express()
-const allowedHosts = ["pocketlib.app", "www.pocketlib.app", "staging.pocketlib.app", "localhost", "127.0.0.1", "[::1]"]
+const allowedHosts = [
+	"pocketlib.app",
+	"www.pocketlib.app",
+	"staging.pocketlib.app",
+	"pocketlib-staging.164.37.119.126.sslip.io",
+	"localhost",
+	"127.0.0.1",
+	"[::1]"
+]
 const commonEngine = new CommonEngine({ allowedHosts })
 
 /**
